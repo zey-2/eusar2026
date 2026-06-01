@@ -47,3 +47,13 @@ tags: [keynote, AI, SAR, academia]
 - [[University of the Bundeswehr Munich]] — Professor and lab head
 - [[DLR]] — Former affiliations, ongoing collaboration
 - [[AI in SAR]] — Keynote topic
+
+## External Links and Papers
+- LinkedIn: [Michael Schmitt](https://de.linkedin.com/in/michael-schmitt-a466261a)
+- X: Not found.
+- Profiles: [UniBw professor page](https://www.unibw.de/lrt9/lrt-9.3/personen/univ-prof-dr-ing-habil-michael-schmitt); [personal homepage](https://schmitt-muc.github.io/)
+- Selected popular papers:
+  - "The SEN1-2 Dataset for Deep Learning in SAR-Optical Data Fusion" — [arXiv](https://arxiv.org/abs/1807.01569)
+  - "Deep-learning-based single-image height reconstruction from very-high-resolution SAR intensity data" — [DOI](https://doi.org/10.1016/j.isprsjprs.2021.11.012)
+  - "Mining hard negative samples for SAR-optical image matching using generative adversarial networks" — [TUM publication page](https://portal.fis.tum.de/en/publications/mining-hard-negative-samples-for-sar-optical-image-matching-using/)
+  - "A Globally Applicable Method for NDVI Estimation from Sentinel-1 SAR Backscatter Using a Deep Neural Network and the SEN12TP Dataset" — [DOI page](https://link.springer.com/article/10.1007/s41064-023-00238-y)

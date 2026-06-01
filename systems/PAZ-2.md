@@ -44,5 +44,6 @@ aliases: [PAZ-2, PAZ2, SEOSAT]
 - [[INTA]] — Spanish space agency
 
 ## External Links
+- System page: [Airbus PAZ-2 contract announcement](https://www.airbus.com/en/newsroom/press-releases/2025-07-airbus-awarded-hisdesat-contract-to-build-paz-2-satellites)
 - Wikipedia: [PAZ (satellite) on Wikipedia](https://en.wikipedia.org/wiki/PAZ_(satellite)) (covers current PAZ)
 - INTA: [www.inta.es](https://www.inta.es)

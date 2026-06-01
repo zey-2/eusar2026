@@ -61,3 +61,7 @@ aliases: [Aresys, Aresys Srl, Aresys srl, ARESYS]
 - [[Harmony]] — Processing, synchronization
 - [[Politecnico di Milano]] — Drone SAR collaboration
 - [[DLR]] — ROSE-L processor collaboration
+
+## External Links
+- Website: [www.aresys.it](https://www.aresys.it/)
+- Wikipedia: No dedicated English Wikipedia page found.

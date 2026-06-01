@@ -42,3 +42,13 @@ tags: [DLR, digital-beamforming, multistatic-SAR, next-gen-systems]
 - [[Alberto Moreira]] — Frequent collaborator
 - [[Digital Beamforming]] — Key research area
 - [[Multistatic and Distributed SAR]] — Multiple papers
+
+## External Links and Papers
+- LinkedIn: [Gerhard Krieger](https://de.linkedin.com/in/gerhard-krieger-32b6a9125)
+- X: Not found.
+- Profiles: [ORCID](https://orcid.org/0000-0002-4548-0285); [DLR IEEE Fellow note](https://www.dlr.de/de/hr/aktuelles/nachrichten/2012/befoerderung-zum-ieee-fellow-gerhard-krieger); [Wikipedia](https://en.wikipedia.org/wiki/Gerhard_Johannes_Krieger)
+- Selected popular papers:
+  - "A tutorial on synthetic aperture radar" — [DOI](https://doi.org/10.1109/MGRS.2013.2248301)
+  - "MIMO-SAR: Opportunities and Pitfalls" — [DOI](https://doi.org/10.1109/TGRS.2013.2263934)
+  - "TanDEM-X: A Satellite Formation for High Resolution SAR Interferometry" — [DOI](https://doi.org/10.1109/TGRS.2007.900693)
+  - "Advanced Concepts for High-Resolution Wide-Swath SAR Imaging" — [DLR PDF](https://elib.dlr.de/64963/1/KrYoGe10.pdf)

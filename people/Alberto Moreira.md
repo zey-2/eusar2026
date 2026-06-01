@@ -39,3 +39,12 @@ tags: [DLR, SAR, next-gen-systems, cognitive-SAR, digital-beamforming]
 ## Connections
 - [[DLR]] — Director
 - [[Next Generation SAR Systems]] — Visionary work
+
+## External Links and Papers
+- LinkedIn: Not confidently matched.
+- X: Not found.
+- Profiles: [DLR director CV](https://www.dlr.de/de/hr/ueber-uns/das-institut/direktor); [ORCID](https://orcid.org/0000-0002-3436-9653)
+- Selected popular papers:
+  - "A tutorial on synthetic aperture radar" — [DOI](https://doi.org/10.1109/MGRS.2013.2248301)
+  - "TanDEM-X: A Satellite Formation for High Resolution SAR Interferometry" — [DOI](https://doi.org/10.1109/TGRS.2007.900693)
+  - "TanDEM-X: A radar interferometer with two formation-flying satellites" — [DOI](https://doi.org/10.1016/j.actaastro.2013.03.008)

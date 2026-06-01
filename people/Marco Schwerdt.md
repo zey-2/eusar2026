@@ -36,3 +36,12 @@ tags: [DLR, SAR-calibration, Sentinel-1, ROSE-L, NISAR]
 - [[Sentinel-1]] — Independent calibration
 - [[ROSE-L]] — Calibration planning
 - [[NISAR]] — Calibration cross-reference
+
+## External Links and Papers
+- LinkedIn: Not found.
+- X: Not found.
+- Profiles: [DLR exceptional achievements profile](https://www.dlr.de/en/hr/latest/news/2025/dlr-exceptional-achievements-in-science-marco-schwerdt); [DBLP](https://dblp.dagstuhl.de/pid/92/8951.html)
+- Selected popular papers:
+  - "Precise Antenna Pointing Determination in Elevation for Spaceborne SAR Systems Using Coherent Pattern Differences" — [DOI page](https://www.mdpi.com/2072-4292/11/3/320)
+  - "TerraSAR-X Calibration - First Results" — [DLR PDF](https://elib.dlr.de/47827/2/paper131.pdf)
+  - "The TerraSAR-X Antenna Model Approach" — [DLR eLib](https://elib.dlr.de/48688/)

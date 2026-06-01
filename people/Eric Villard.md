@@ -43,3 +43,11 @@ tags: [keynote, astronomy, interferometry, ESO]
 - [[ESO]] — European Southern Observatory
 - [[ALMA]] — Atacama Large Millimeter/submillimeter Array
 - [[Multistatic SAR]] — Cross-disciplinary relevance for synchronization and phase referencing
+
+## External Links and Papers
+- LinkedIn: Not confidently matched.
+- X: Not found.
+- Profiles: [ALMA Observatory profile](https://www.almaobservatory.org/en/team/eric-villard/)
+- Selected popular papers:
+  - "A BRAIN study to tackle image analysis with artificial intelligence in the ALMA 2030 era" — [arXiv](https://arxiv.org/abs/2311.10657)
+- Note: Outside-field keynote; profile and publications are astronomy/interferometry rather than SAR.

@@ -66,3 +66,7 @@ aliases: [TanDEM-X, TerraSAR-X, TDX, TSX, Tandem-X]
 - [[Sentinel-1]] — Complementary C-band
 - [[AI and Machine Learning in SAR]] — AI4TDX project
 - [[TerraSAR-FOX]] — Future mission concept in Phase A
+
+## External Links
+- System page: [DLR TanDEM-X](https://www.dlr.de/en/research-and-transfer/projects-and-missions/tandem-x)
+- Wikipedia: [TanDEM-X on Wikipedia](https://en.wikipedia.org/wiki/TanDEM-X)

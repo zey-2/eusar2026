@@ -43,3 +43,5 @@ aliases: [DuoLIM, DLR DuoLIM]
 
 ## External Links
 - DLR Microwaves Institute: [www.dlr.de/hr](https://www.dlr.de/hr)
+- System description: [DLR research report describing DuoLIM](https://elib.dlr.de/218515/1/DLR_FB_2025_36.pdf)
+- Wikipedia: No dedicated English Wikipedia page found.

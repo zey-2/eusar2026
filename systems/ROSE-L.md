@@ -83,3 +83,8 @@ aliases: [ROSE-L, ESA ROSE-L, Radar Observing System for Europe at L-band]
 - [[BIOMASS]] — P-band complement
 - [[NISAR]] — Used as calibration test case
 - [[Marco Schwerdt]] — SAR calibration (Sentinel-1, ROSE-L, NISAR)
+
+## External Links
+- System page: [ESA ROSE-L contract announcement](https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Contract_signed_for_new_Copernicus_ROSE-L_mission)
+- Recent system milestone: [ESA ROSE-L radar ground test](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/ROSE-L_radar_unfolds_in_crucial_ground_test)
+- Wikipedia: No dedicated English Wikipedia page found.

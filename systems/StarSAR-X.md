@@ -43,3 +43,5 @@ aliases: [StarSAR-X, StarSAR X]
 
 ## External Links
 - MetaSensing: [www.metasensing.com](https://www.metasensing.com)
+- System page: [MetaSensing StarSAR-X](https://metasensing.com/starsar-x/)
+- Wikipedia: No dedicated English Wikipedia page found.

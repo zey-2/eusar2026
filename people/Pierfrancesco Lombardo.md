@@ -29,3 +29,13 @@ tags: [awards-chair, academia, Sapienza]
 ## Connections
 - [[University of Sapienza Roma]] — Employer
 - [[International Advisory Committee]] — Member
+
+## External Links and Papers
+- LinkedIn: [Pierfrancesco Lombardo](https://it.linkedin.com/in/pierfrancesco-lombardo-8752ab40)
+- X: Not found.
+- Profiles: [Sapienza seminar flyer](https://corsidilaurea.uniroma1.it/sites/default/files/avvisi/2026volantino_seminario_lombardo.pdf)
+- Selected papers:
+  - "Segmentation-based technique for ship detection in SAR Images" — [DOI](https://doi.org/10.1049/ip-rsn:20010387)
+  - "Investigating the shadow radiation of 3-dimensional radar targets in the near field" — [DOI](https://doi.org/10.23919/EURAD.2017.8249136)
+  - "Oil spill detection using a coastal high-resolution radar" — [IRIS](https://iris.uniroma1.it/handle/11573/380208)
+- Note: Publication mix is radar/SAR-adjacent rather than spaceborne SAR-only.

@@ -39,3 +39,13 @@ tags: [DLR, digital-beamforming, cognitive-SAR, low-orbit-SAR]
 - [[Alberto Moreira]] — Frequent collaborator
 - [[Digital Beamforming]] — Key research area
 - [[Cognitive SAR]] — Maritime surveillance concept leader
+
+## External Links and Papers
+- LinkedIn: [Marwan Younis](https://de.linkedin.com/in/marwan-younis-19332613)
+- X: Not found.
+- Profiles: [DLR interview/bio](https://www.dlr.de/en/blog/archive/2012/dlr-webcast-interview-with-marwan-younis-at-igarss-2012); [DLR professorship note](https://www.dlr.de/de/hr/aktuelles/nachrichten/2017/professor-am-kit-marwan-younis)
+- Selected popular papers:
+  - "A tutorial on synthetic aperture radar" — [DOI](https://doi.org/10.1109/MGRS.2013.2248301)
+  - "Digital beamforming techniques for multi-channel synthetic aperture radar" — [DOI](https://doi.org/10.1109/IGARSS.2016.7729361)
+  - "TanDEM-X: A Satellite Formation for High Resolution SAR Interferometry" — [DOI](https://doi.org/10.1109/TGRS.2007.900693)
+  - "Slow Pulse Repetition Interval Variation for High-Resolution Wide-Swath SAR Imaging" — [DOI](https://doi.org/10.1109/TGRS.2020.3023472)

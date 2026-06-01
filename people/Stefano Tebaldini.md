@@ -38,3 +38,13 @@ tags: [Politecnico-di-Milano, BIOMASS, ionosphere, UAV-SAR, tomography]
 - [[BIOMASS]] — Ionosphere, tomography, atmospheric correction
 - [[UAV-Based and Small-Platform SAR]] — Tomography, phase calibration
 - [[Aresys]] — Frequent collaborator
+
+## External Links and Papers
+- LinkedIn: [Stefano Tebaldini](https://it.linkedin.com/in/stefano-tebaldini-10698090)
+- X: Not found.
+- Profiles: [Politecnico di Milano profile](https://www.deib.polimi.it/ita/personale/details/380084); [ScienceDirect author page](https://www.sciencedirect.com/author/23029200500/stefano-tebaldini)
+- Selected popular papers:
+  - "Imaging the internal structure of an alpine glacier via L-band airborne SAR tomography" — [DOI](https://doi.org/10.1109/TGRS.2016.2597361)
+  - "Airborne and satellite SAR tomography: a tool to investigate forests and glaciers structures" — [DOI](https://doi.org/10.1080/19475683.2016.1157518)
+  - "Multi-Beam Automotive SAR Imaging in Urban Scenarios" — [arXiv](https://arxiv.org/abs/2110.14988)
+  - "Exploring ISAC Technology for UAV SAR Imaging" — [arXiv](https://arxiv.org/abs/2401.10606)

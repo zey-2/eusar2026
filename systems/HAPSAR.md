@@ -46,3 +46,5 @@ aliases: [HAPSAR, DLR HAPSAR]
 
 ## External Links
 - DLR Microwaves Institute: [www.dlr.de/hr](https://www.dlr.de/hr)
+- System context: [DLR uncrewed high-altitude platform HAP](https://www.dlr.de/en/research-and-transfer/projects-and-missions/uncrewed-high-altitude-platform-hap)
+- Wikipedia: No dedicated English Wikipedia page found.

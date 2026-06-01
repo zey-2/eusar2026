@@ -59,3 +59,5 @@ aliases: [Enceladus InSAR, Enceladus Orbital InSAR]
 
 ## External Links
 - Enceladus: [solarsystem.nasa.gov/moons/saturn-moons/enceladus](https://solarsystem.nasa.gov/moons/saturn-moons/enceladus/)
+- System context: [DLR Enceladus Explorer](https://www.dlr.de/en/ar/topics-missions/space-technologies/dlr-explorer-initiatives/enex-enceladus-explorer)
+- Wikipedia: No dedicated English Wikipedia page found.

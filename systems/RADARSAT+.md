@@ -46,6 +46,7 @@ aliases: [RADARSAT+, RCM, RADARSAT Constellation Mission, MDA CHORUS]
 - [[MDA]] — Developer
 
 ## External Links
+- System page: [CSA RADARSAT+](https://www.asc-csa.gc.ca/eng/satellites/earth-observation/radarsat-plus/)
 - RCM: [www.asc-csa.gc.ca/eng/satellites/radarsat/](https://www.asc-csa.gc.ca/eng/satellites/radarsat/)
 - Wikipedia: [RADARSAT Constellation on Wikipedia](https://en.wikipedia.org/wiki/RADARSAT_Constellation)
 - MDA: [www.mdacorporation.com](https://www.mdacorporation.com)

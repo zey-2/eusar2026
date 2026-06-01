@@ -44,3 +44,13 @@ tags: [ETH, DLR, TanDEM-X, BIOMASS, polarimetry, snow-ice]
 - [[TanDEM-X]] — 4D phase science lead
 - [[BIOMASS]] — Key science contributor
 - [[Konstantinos P. Papathanassiou]] — Frequent collaborator
+
+## External Links and Papers
+- LinkedIn: [Irena Hajnsek](https://de.linkedin.com/in/irena-hajnsek-7356444)
+- X: Not found.
+- Profiles: [ETH profile](https://baug.ethz.ch/departement/personen/mitarbeiter/personen-detail.MTY5NjAx.TGlzdC82NzksLTU1NTc1NDEwMQ%3D%3D.html); [DLR note](https://www.dlr.de/en/hr/latest/news/2024/doctor-honoris-causa-by-the-university-of-oslo-for-irena-hajnsek); [Wikipedia](https://en.wikipedia.org/wiki/Irena_Hajnsek)
+- Selected popular papers:
+  - "A tutorial on synthetic aperture radar" — [DOI](https://doi.org/10.1109/MGRS.2013.2248301)
+  - "TanDEM-X Pol-InSAR performance for forest height estimation" — [DOI](https://doi.org/10.1109/TGRS.2013.2296533)
+  - "Assessment of soil moisture effects on L-band radar interferometry" — [CiNii](https://cir.nii.ac.jp/crid/1362544419319755520)
+  - "Polarimetric Synthetic Aperture Radar" — [DOI](https://doi.org/10.1007/978-3-030-56504-6)

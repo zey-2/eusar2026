@@ -40,3 +40,13 @@ tags: [DLR, bistatic-SAR, polarimetry, tomography, BIOMASS]
 - [[BIOMASS]] — Key calibration/validation scientist
 - [[Polarimetry]] — Pol-InSAR expert
 - [[Irena Hajnsek]] — Collaborator on BIOMASS, TanDEM-X
+
+## External Links and Papers
+- LinkedIn: Not found.
+- X: Not found.
+- Profiles: [ForestGEO profile](https://forestgeo.si.edu/papathanassiou-konstantinos-p); [DBLP](https://dblp.org/pid/85/8948); [Wikipedia](https://en.wikipedia.org/wiki/Konstantinos_Papathanassiou)
+- Selected popular papers:
+  - "Single-baseline polarimetric SAR interferometry" — [DOI](https://doi.org/10.1109/36.964971)
+  - "Three-stage inversion process for polarimetric SAR interferometry" — [DLR eLib](https://elib.dlr.de/6141/)
+  - "Spaceborne Polarimetric SAR Interferometry: Performance Analysis and Mission Concepts" — [DOI](https://doi.org/10.1155/ASP.2005.3272)
+  - "TanDEM-X Pol-InSAR performance for forest height estimation" — [DOI](https://doi.org/10.1109/TGRS.2013.2296533)

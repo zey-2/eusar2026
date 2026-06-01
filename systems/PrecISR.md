@@ -45,3 +45,5 @@ aliases: [PrecISR, HENSOLDT PrecISR]
 
 ## External Links
 - HENSOLDT: [www.hensoldt.net](https://www.hensoldt.net)
+- System page: [HENSOLDT PrecISR launch announcement](https://www.hensoldt.net/press/press-release/news/detail/News/hensoldt-brings-new-airborne-surveillance-radar-onto-market/)
+- Wikipedia: No dedicated English Wikipedia page found.

@@ -68,3 +68,7 @@ The **German Aerospace Center (DLR)** is Germany's national research center for 
 - [[TerraSAR-X]] — DLR-operated SAR satellite
 - [[TanDEM-X]] — DLR bistatic SAR mission
 - [[BIOMASS]] — ESA mission with major DLR involvement
+
+## External Links
+- Website: [www.dlr.de](https://www.dlr.de/en/)
+- Wikipedia: [German Aerospace Center on Wikipedia](https://en.wikipedia.org/wiki/German_Aerospace_Center)

@@ -42,3 +42,13 @@ tags: [DLR, bistatic-SAR, ground-processor, BIOMASS, ROSE-L]
 - [[ROSE-L]] — Ground processor lead
 - [[BIOMASS]] — Processor development
 - [[Harmony]] — Processing validation
+
+## External Links and Papers
+- LinkedIn: Not found.
+- X: Not found.
+- Profiles: [DLR IEEE Fellow note](https://www.dlr.de/en/hr/latest/news/2024/elevation-to-ieee-fellow-pau-prats-iraola); [CiNii author page](https://cir.nii.ac.jp/crid/1382544419737260420)
+- Selected popular papers:
+  - "A tutorial on synthetic aperture radar" — [DOI](https://doi.org/10.1109/MGRS.2013.2248301)
+  - "Interferometric Processing of Sentinel-1 TOPS Data" — [DOI](https://doi.org/10.1109/TGRS.2015.2497902)
+  - "TOPS Interferometry With TerraSAR-X" — [DOI](https://doi.org/10.1109/TGRS.2011.2178247)
+  - "Role of the Orbital Tube in Interferometric Spaceborne SAR Missions" — [DOI](https://doi.org/10.1109/LGRS.2015.2409885)

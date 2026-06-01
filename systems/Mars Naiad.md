@@ -51,3 +51,5 @@ aliases: [Mars Naiad, Naiad Mars SAR]
 
 ## External Links
 - CSA: [www.asc-csa.gc.ca](https://www.asc-csa.gc.ca)
+- System description: [Mars Naiad ICES 2026 abstract](https://www.hou.usra.edu/meetings/ices2026/pdf/4021.pdf)
+- Wikipedia: No dedicated English Wikipedia page found.

@@ -42,3 +42,7 @@ aliases: [TAS, ThalesAleniaSpace, Thales Alenia Space Italia, Thales Alenia Spac
 - [[Harmony]] — SAR instrument developer
 - [[Cosmo-SkyMed Second Generation]] — Spacecraft developer
 - [[Italian Space Agency]] — National programmes (CSG, IRIDE, LISARD)
+
+## External Links
+- Website: [www.thalesaleniaspace.com](https://www.thalesaleniaspace.com/)
+- Wikipedia: [Thales Alenia Space on Wikipedia](https://en.wikipedia.org/wiki/Thales_Alenia_Space)

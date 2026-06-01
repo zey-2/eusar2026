@@ -69,3 +69,7 @@ The **European Space Agency (ESA)** is the dominant institutional actor in Europ
 - [[Sentinel-1]] — ESA C-band constellation
 - [[ROSE-L]] — ESA L-band future mission
 - [[Harmony]] — ESA bistatic InSAR mission
+
+## External Links
+- Website: [www.esa.int](https://www.esa.int/)
+- Wikipedia: [European Space Agency on Wikipedia](https://en.wikipedia.org/wiki/European_Space_Agency)

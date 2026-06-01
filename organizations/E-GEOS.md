@@ -35,3 +35,7 @@ aliases: [E-Geos, EGEOS]
 - [[Italian Space Agency]] — Joint venture partner
 - [[IRIDE-NIMBUS]] — Simulation support
 - [[CNR-IREA]] — Processing collaboration
+
+## External Links
+- Website: [www.e-geos.it](https://www.e-geos.it/en/)
+- Wikipedia: No dedicated English Wikipedia page found.

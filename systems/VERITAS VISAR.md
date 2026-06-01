@@ -45,3 +45,8 @@ aliases: [VERITAS, VISAR, Venus Emissivity Radio Science InSAR Topography and Sp
 - [[On-board SAR Processing]] — Data compression for bandwidth-limited downlink
 - [[DLR]] — Processing support
 - [[Interplanetary SAR Missions]] — Venus radar mapping
+
+## External Links
+- Mission page: [JPL VERITAS](https://www.jpl.nasa.gov/missions/veritas)
+- NASA Science: [VERITAS mission](https://science.nasa.gov/mission/veritas/)
+- Wikipedia: [VERITAS spacecraft on Wikipedia](https://en.wikipedia.org/wiki/VERITAS_(spacecraft)) (mission page; VISAR is the radar instrument)

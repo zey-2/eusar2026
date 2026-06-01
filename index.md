@@ -1,6 +1,6 @@
 # EUSAR 2026 Wiki Index
 
-> Last updated: 2026-06-01 (lint maintenance pass)
+> Last updated: 2026-06-01 (external link enrichment pass)
 
 ## Sources
 

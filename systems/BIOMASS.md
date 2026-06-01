@@ -95,3 +95,7 @@ aliases: [BIOMASS, ESA BIOMASS, Biomass mission]
 - [[Sentinel-1]] — Complementary C-band
 - [[3D-ABC]] — Foundation model for carbon stock mapping using BIOMASS data
 - [[NISAR]] — Complementary L/S-band mission
+
+## External Links
+- System page: [ESA Biomass](https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Biomass)
+- Wikipedia: [Biomass satellite on Wikipedia](https://en.wikipedia.org/wiki/Biomass_(satellite))

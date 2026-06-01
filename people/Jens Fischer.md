@@ -29,3 +29,11 @@ tags: [publication-chair, DLR, EDAS]
 ## Connections
 - [[DLR]] — Employer
 - [[EUSAR 2026 Programme]] — Conference proceedings management
+
+## External Links and Papers
+- LinkedIn: [Jens Fischer](https://de.linkedin.com/in/jens-fischer-43b4145a)
+- X: Not found.
+- Profiles: No strong institutional bio found in the quick web pass.
+- Selected paper:
+  - "Geometric, Radiometric, Polarimetric and Along-Track Interferometric Calibration of the new F-SAR system of DLR in X-Band" — [DLR PDF](https://elib.dlr.de/53818/1/Fischer-1569085005-final.pdf)
+- Note: Name is common; the LinkedIn match appears relevant because it is DLR/EUSAR-related, but standalone bio coverage is limited.

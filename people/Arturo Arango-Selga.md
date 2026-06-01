@@ -28,3 +28,11 @@ tags: [exhibition-chair, HENSOLDT, industry]
 ## Connections
 - [[HENSOLDT]] — Employer
 - [[EUSAR 2026 Programme]] — Exhibition organization
+
+## External Links and Papers
+- LinkedIn: [Arturo ARANGO SELGA](https://de.linkedin.com/in/arturo-arango-selga)
+- X: Not found.
+- Profiles: [XING](https://www.xing.com/profile/Arturo_ArangoSelga)
+- Selected writeup/paper:
+  - "Design and test of beamforming networks" — [DLR thesis PDF](https://elib.dlr.de/47574/1/Master_thesis_report_Arturo_Arango_Selga.pdf)
+- Note: Public footprint found is mostly industry and programme management; no strong SAR publication list surfaced under this exact name.

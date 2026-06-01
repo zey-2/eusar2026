@@ -41,3 +41,10 @@ tags: [conference-chair, industry, ESA-alumni]
 ## Connections
 - [[European Space Agency]] — D/TEC Director
 - [[Airbus Defence and Space]] — Former senior leadership roles
+
+## External Links and Papers
+- LinkedIn: [Dietmar Pilz](https://de.linkedin.com/in/dietmar-pilz-0489bbb1)
+- X: Not found.
+- Profiles: [ESA profile](https://www.esa.int/About_Us/Corporate_news/Dietmar_Pilz_Director_of_Technology_Engineering_and_Quality); [ESA Commercialisation Gateway speaker page](https://commercialisation.esa.int/esa-event-speaker/dietmar-pilz/)
+- Selected popular papers: No clearly SAR-authored papers found in the quick web pass.
+- Note: Executive and engineering leadership profile; not primarily visible as an SAR publication author.

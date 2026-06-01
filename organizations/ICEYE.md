@@ -44,3 +44,7 @@ aliases: [ICEYE, ICEYE Oy, ICEYE OY]
 - [[Sentinel-1]] — Comparable commercial/operational SAR data sources
 - [[Axis1.2]] — ICEYE's next-gen SAR space segment
 - [[Passive SAR Imaging]] — ICEYE satellites used as illuminators
+
+## External Links
+- Website: [www.iceye.com](https://www.iceye.com/)
+- Wikipedia: [ICEYE on Wikipedia](https://en.wikipedia.org/wiki/ICEYE)

@@ -86,3 +86,8 @@ aliases: [Sentinel-1A, Sentinel-1B, Sentinel-1C, Sentinel-1D, S-1]
 - [[ROSE-L]] — Future L-band complement
 - [[NISAR]] — L/S-band complement
 - [[Marco Schwerdt]] — In-orbit calibration lead
+
+## External Links
+- System page: [ESA Sentinel-1](https://www.esa.int/Sentinel-1)
+- Technical wiki: [Copernicus SentiWiki Sentinel-1](https://sentiwiki.copernicus.eu/web/sentinel-1)
+- Wikipedia: [Sentinel-1 on Wikipedia](https://en.wikipedia.org/wiki/Sentinel-1)

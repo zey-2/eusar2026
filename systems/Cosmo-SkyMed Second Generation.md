@@ -80,3 +80,7 @@ aliases: [CSG, COSMO-SkyMed, COSMO-SkyMed Second Generation, Cosmo-SkyMed 2nd Ge
 - [[CNR-IREA]] — P-SBAS processing
 - [[SAOCOM]] — Mentioned in joint P-SBAS processing
 - [[IRIDE-NIMBUS]] — Complementary Italian SAR constellation
+
+## External Links
+- System page: [ASI COSMO-SkyMed](https://www.asi.it/en/earth-science/cosmo-skymed/)
+- Wikipedia: [COSMO-SkyMed on Wikipedia](https://en.wikipedia.org/wiki/COSMO-SkyMed) (covers the broader COSMO-SkyMed system, not only Second Generation)

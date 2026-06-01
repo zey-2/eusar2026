@@ -52,3 +52,7 @@ aliases: [Airbus DS, Airbus Defence and Space GmbH]
 - [[PAZ-2]] — Satellite developer
 - [[BIOMASS]] — LDR provider
 - [[HENSOLDT]] — Defence radar collaboration
+
+## External Links
+- Website: [space-solutions.airbus.com](https://space-solutions.airbus.com/)
+- Wikipedia: [Airbus Defence and Space on Wikipedia](https://en.wikipedia.org/wiki/Airbus_Defence_and_Space)

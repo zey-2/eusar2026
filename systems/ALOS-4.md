@@ -48,3 +48,7 @@ aliases: [ALOS-4, PALSAR-3, Advanced Land Observing Satellite-4]
 - [[ALOS-2]] — Predecessor, mutual interferometry demonstrated
 - [[NISAR]] — Another L-band SAR mission
 - [[Polarimetry]] — PolSAR decomposition studies
+
+## External Links
+- System page: [JAXA ALOS-4](https://global.jaxa.jp/projects/sat/alos4/?hl=en)
+- Wikipedia: [ALOS-4 on Wikipedia](https://en.wikipedia.org/wiki/ALOS-4)

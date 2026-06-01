@@ -74,3 +74,7 @@ aliases: [Harmony mission, ESA Harmony]
 - [[OHB System AG]] — Platform
 - [[Aresys]] — Processing
 - [[Multistatic SAR]] — Bistatic mission concept
+
+## External Links
+- System page: [ESA Harmony mission build contract](https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Contract_secures_build_for_ESA_s_Harmony_mission)
+- Wikipedia: [Harmony satellite on Wikipedia](https://en.wikipedia.org/wiki/Harmony_(satellite))

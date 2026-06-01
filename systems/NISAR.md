@@ -90,3 +90,8 @@ aliases: [NISAR, NASA-ISRO SAR, NISAR mission]
 - [[BIOMASS]] — Complementary P-band mission
 - [[ALOS-4]] — Another L-band SAR mission
 - [[Marco Schwerdt]] — SAR calibration for NISAR
+
+## External Links
+- System page: [NISAR observatory overview](https://nisar.jpl.nasa.gov/mission/observatory/overview/)
+- NASA Science: [NISAR mission](https://science.nasa.gov/mission/nisar)
+- Wikipedia: [NISAR satellite on Wikipedia](https://en.wikipedia.org/wiki/NISAR_(satellite))

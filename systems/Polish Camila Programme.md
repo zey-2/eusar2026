@@ -39,4 +39,6 @@ The **Polish Camila Programme** is Poland's national SAR satellite programme. At
 
 ## External Links
 - POLSA: [www.polsa.gov.pl](https://www.polsa.gov.pl)
+- Programme context: [POLSA National Recovery Plan](https://polsa.gov.pl/krajowy-plan-odbudowy/)
 - Eycore: [www.eycore.com](https://www.eycore.com)
+- Wikipedia: No dedicated English Wikipedia page found.

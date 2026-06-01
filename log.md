@@ -261,3 +261,22 @@ tags: []
 - `Marco Schwerdt` — **Linked** from Sentinel-1, ROSE-L, NISAR system pages
 - **All 6 orphan people pages now have incoming wikilinks**
 
+## [2026-06-01] maintenance | External links for organizations, systems, and people
+
+**What changed**: Enriched entity pages with web-derived external links for conference preparation.
+
+### Files updated
+- Organization pages: added missing `## External Links` sections for Airbus Defence and Space, Aresys, E-GEOS, ESA, DLR, ICEYE, and Thales Alenia Space.
+- System pages: added or expanded `## External Links` sections with official system/mission/product pages and Wikipedia links or explicit "no dedicated English Wikipedia page found" notes.
+- People pages: added `## External Links and Papers` sections for all 17 people pages with LinkedIn/X status, credible profile/writeup links, and selected popular or relevant papers where available.
+- `index.md`: updated the maintenance timestamp note.
+- `.gitignore`: added `.obsidian/` to keep local Obsidian workspace settings out of commits, per user request.
+
+### Decisions and uncertainties
+- For systems without dedicated official pages, used the best available official or high-confidence system description, such as DLR reports, ESA programme pages, POLSA context pages, or current conference abstracts.
+- For people, weak or ambiguous LinkedIn/X matches were marked as not found or not confidently matched rather than recorded as definitive.
+- Some industry and conference-leadership people have thinner public publication footprints than academic researchers; those pages now state the limitation explicitly.
+- `.obsidian/` is treated as local editor/workspace state for this repository unless the user explicitly asks to track a specific Obsidian configuration file.
+
+### Follow-ups
+- Consider adding dedicated pages for high-frequency missing entities that now appear in external-link notes, especially JAXA, ALOS-2, University of Sapienza Roma, ESO, and ALMA.

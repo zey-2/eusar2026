@@ -60,5 +60,7 @@ aliases: [IRIDE-NIMBUS, NIMBUS, IRIDE NIMBUS SAR]
 - [[Thales Alenia Space]] — Spacecraft developer
 
 ## External Links
-- IRIDE Programme: [www.iris.it](https://www.iride.it) (Italian government programme)
+- IRIDE Programme: [www.iride.gov.it](https://www.iride.gov.it/) (Italian government programme)
+- System page: [ESA IRIDE satellites](https://www.esa.int/Applications/Observing_the_Earth/IRIDE/IRIDE_satellites)
 - ASI: [www.asi.it](https://www.asi.it)
+- Wikipedia: No dedicated English Wikipedia page found.
