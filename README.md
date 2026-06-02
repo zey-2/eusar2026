@@ -2,6 +2,10 @@
 
 A knowledge wiki for the **16th European Conference on Synthetic Aperture Radar (EUSAR 2026)**, June 8–11, 2026 in Baden-Baden, Germany. Maintained collaboratively by a human curator and an LLM agent.
 
+## Wiki Preview
+
+![EUSAR 2026 wiki screenshot](Screenshot.jpeg)
+
 ## Quick Start
 
 ### Open in Obsidian (Recommended)

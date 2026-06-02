@@ -280,3 +280,14 @@ tags: []
 
 ### Follow-ups
 - Consider adding dedicated pages for high-frequency missing entities that now appear in external-link notes, especially JAXA, ALOS-2, University of Sapienza Roma, ESO, and ALMA.
+
+## [2026-06-02] maintenance | README wiki preview
+
+**What changed**: Added `Screenshot.jpeg` to `README.md` so new readers can quickly understand the wiki experience before opening it in Obsidian.
+
+### Files updated
+- `README.md`: added a `## Wiki Preview` section with the screenshot.
+- `log.md`: recorded this maintenance update.
+
+### Decisions and uncertainties
+- Placed the screenshot before Quick Start so it acts as an immediate visual orientation.
